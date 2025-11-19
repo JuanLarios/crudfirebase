@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69807465933",
+    "project_id": "appbdfirebasejuan",
+    "storage_bucket": "appbdfirebasejuan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69807465933:android:750987f5d052e6eb25d084",
+        "android_client_info": {
+          "package_name": "com.jmgl.appfirbase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwy5G5BGTFMdfUMyTr46AClORVfoqTa7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
